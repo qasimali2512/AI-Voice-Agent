@@ -1,0 +1,241 @@
+/* ===========================
+   Import CSS Files
+=========================== */
+
+@import "./sidebar.css";
+@import "./navbar.css";
+@import "./dashboard.css";
+@import "./animation.css";
+@import "./pages.css";
+
+/* ===========================
+   Google Font
+=========================== */
+
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap");
+
+/* ===========================
+   CSS Variables
+=========================== */
+
+:root{
+  --bg:#090E17;
+  --card:#111827;
+  --card-hover:#1B2334;
+  --border:#1F2937;
+
+  --primary:#4F46E5;
+  --secondary:#06B6D4;
+
+  --success:#22C55E;
+  --danger:#EF4444;
+  --warning:#F59E0B;
+
+  --text:#FFFFFF;
+  --text-secondary:#94A3B8;
+
+  --radius:18px;
+
+  --transition:.3s ease;
+}
+
+/* ===========================
+   Reset
+=========================== */
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+
+  font-family:"Inter",sans-serif;
+
+  background:var(--bg);
+
+  color:var(--text);
+
+  overflow-x:hidden;
+
+}
+
+/* ===========================
+   Layout
+=========================== */
+
+.app{
+
+  display:flex;
+
+  min-height:100vh;
+
+}
+
+.main{
+
+  flex:1;
+
+  display:flex;
+
+  flex-direction:column;
+
+  overflow:hidden;
+
+  background:transparent;
+
+  position:relative;
+
+  z-index:1;
+
+}
+
+/* ===========================
+   Links
+=========================== */
+
+a{
+
+  color:inherit;
+
+  text-decoration:none;
+
+}
+
+/* ===========================
+   Lists
+=========================== */
+
+ul{
+
+  list-style:none;
+
+}
+
+/* ===========================
+   Images
+=========================== */
+
+img{
+
+  width:100%;
+
+  display:block;
+
+}
+
+/* ===========================
+   Buttons
+=========================== */
+
+button{
+
+  border:none;
+
+  outline:none;
+
+  cursor:pointer;
+
+  transition:var(--transition);
+
+  font-family:inherit;
+
+}
+
+/* ===========================
+   Inputs
+=========================== */
+
+input,
+textarea{
+
+  border:none;
+
+  outline:none;
+
+  font-family:inherit;
+
+}
+
+/* ===========================
+   Common Card
+=========================== */
+
+.card{
+
+  background:var(--card);
+
+  border:1px solid var(--border);
+
+  border-radius:var(--radius);
+
+  padding:20px;
+
+  transition:var(--transition);
+
+}
+
+.card:hover{
+
+  border-color:var(--primary);
+
+  transform:translateY(-3px);
+
+}
+
+/* ===========================
+   Scrollbar
+=========================== */
+
+::-webkit-scrollbar{
+
+  width:8px;
+
+}
+
+::-webkit-scrollbar-track{
+
+  background:#0d1321;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+  background:var(--primary);
+
+  border-radius:20px;
+
+}
+.page{
+    padding:30px;
+    color:white;
+}
+
+/* ===========================
+   Responsive
+=========================== */
+
+@media(max-width:1100px){
+
+  .app{
+
+    flex-direction:column;
+
+  }
+
+}
+
+@media(max-width:768px){
+
+  body{
+
+    font-size:14px;
+
+  }
+
+}

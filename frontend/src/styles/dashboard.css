@@ -1,0 +1,176 @@
+.stats-card{
+
+background:#111827;
+
+border:1px solid #1F2937;
+
+border-radius:18px;
+
+padding:20px;
+
+}
+
+.stats-card h2{
+
+font-size:34px;
+
+margin:10px 0;
+
+}
+
+.stats-card span{
+
+font-size:13px;
+
+color:#94A3B8;
+
+}
+
+.voice-card{
+    background: #111827;
+    padding: 30px;
+    border-radius: 20px;
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+
+    width: 100%;
+    max-width: 900px;
+
+    margin: 50px auto;
+}
+
+.mic-circle{
+
+width:170px;
+
+height:170px;
+
+margin:35px auto;
+
+border-radius:50%;
+
+background:#1E293B;
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+color:#60A5FA;
+
+}
+
+.voice-buttons{
+
+display:flex;
+
+justify-content:center;
+
+gap:18px;
+
+}
+
+.start-btn{
+
+padding:12px 24px;
+
+background:#2563EB;
+
+color:white;
+
+border-radius:12px;
+
+}
+
+.end-btn{
+
+padding:12px 24px;
+
+background:#DC2626;
+
+color:white;
+
+border-radius:12px;
+
+}
+
+.conversation{
+
+background:#111827;
+
+padding:25px;
+
+border-radius:20px;
+
+}
+
+.message{
+
+padding:12px 18px;
+
+margin-top:15px;
+
+border-radius:10px;
+
+}
+
+.ai{
+
+background:#1F2937;
+
+}
+
+.user{
+
+background:#2563EB;
+
+margin-left:auto;
+
+width:fit-content;
+
+}
+
+.status-card{
+
+background:#111827;
+
+padding:25px;
+
+border-radius:20px;
+
+}
+
+.status{
+
+display:flex;
+
+gap:10px;
+
+margin-top:20px;
+
+}
+
+.recent-card{
+
+background:#111827;
+
+padding:25px;
+
+border-radius:20px;
+
+}
+
+.call{
+
+margin-top:20px;
+
+padding-bottom:15px;
+
+border-bottom:1px solid #1F2937;
+
+}

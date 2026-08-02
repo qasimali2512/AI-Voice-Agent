@@ -1,0 +1,1002 @@
+[
+  {
+    "id": "a25211b6-92c9-4cac-a9ff-44d0041da011",
+    "title": "Voice Agent Call",
+    "status": "active",
+    "started_at": "2026-08-02T14:11:09.498414+00:00",
+    "ended_at": null,
+    "duration_seconds": 0,
+    "transcripts": [],
+    "messages": [],
+    "n8n_events": [
+      {
+        "type": "transcript",
+        "data": {
+          "type": "transcript",
+          "transcript": "Hello.",
+          "role": "assistant",
+          "call_id": "a25211b6-92c9-4cac-a9ff-44d0041da011"
+        },
+        "response": {
+          "status": "error",
+          "message": "HTTPConnectionPool(host='localhost', port=5678): Max retries exceeded with url: /webhook/voice-agent (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=5678): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))"
+        },
+        "time": "2026-08-02T14:12:00.795518+00:00"
+      },
+      {
+        "type": "transcript",
+        "data": {
+          "type": "transcript",
+          "transcript": "Hello.",
+          "role": "assistant",
+          "call_id": "a25211b6-92c9-4cac-a9ff-44d0041da011"
+        },
+        "response": {
+          "status": "error",
+          "message": "HTTPConnectionPool(host='localhost', port=5678): Max retries exceeded with url: /webhook/voice-agent (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=5678): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))"
+        },
+        "time": "2026-08-02T14:12:09.031941+00:00"
+      },
+      {
+        "type": "transcript",
+        "data": {
+          "type": "transcript",
+          "transcript": "Hello. How may I",
+          "role": "assistant",
+          "call_id": "a25211b6-92c9-4cac-a9ff-44d0041da011"
+        },
+        "response": {
+          "status": "error",
+          "message": "HTTPConnectionPool(host='localhost', port=5678): Max retries exceeded with url: /webhook/voice-agent (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=5678): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))"
+        },
+        "time": "2026-08-02T14:12:53.921034+00:00"
+      },
+      {
+        "type": "transcript",
+        "data": {
+          "type": "transcript",
+          "transcript": "Hello. How may I",
+          "role": "assistant",
+          "call_id": "a25211b6-92c9-4cac-a9ff-44d0041da011"
+        },
+        "response": {
+          "status": "error",
+          "message": "HTTPConnectionPool(host='localhost', port=5678): Max retries exceeded with url: /webhook/voice-agent (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=5678): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))"
+        },
+        "time": "2026-08-02T14:12:58.091485+00:00"
+      },
+      {
+        "type": "transcript",
+        "data": {
+          "type": "transcript",
+          "transcript": "Hello. How may I help you",
+          "role": "assistant",
+          "call_id": "a25211b6-92c9-4cac-a9ff-44d0041da011"
+        },
+        "response": {
+          "status": "error",
+          "message": "HTTPConnectionPool(host='localhost', port=5678): Max retries exceeded with url: /webhook/voice-agent (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=5678): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))"
+        },
+        "time": "2026-08-02T14:13:42.975022+00:00"
+      },
+      {
+        "type": "transcript",
+        "data": {
+          "type": "transcript",
+          "transcript": "Hello. How may I help you",
+          "role": "assistant",
+          "call_id": "a25211b6-92c9-4cac-a9ff-44d0041da011"
+        },
+        "response": {
+          "status": "error",
+          "message": "HTTPConnectionPool(host='localhost', port=5678): Max retries exceeded with url: /webhook/voice-agent (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=5678): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))"
+        },
+        "time": "2026-08-02T14:13:55.267774+00:00"
+      }
+    ]
+  },
+  {
+    "id": "930bae5f-f61d-4105-9597-df43d3e4ef98",
+    "title": "Voice Agent Call",
+    "status": "active",
+    "started_at": "2026-08-02T14:53:18.140489+00:00",
+    "ended_at": null,
+    "duration_seconds": 0,
+    "transcripts": [
+      {
+        "text": "Hello.",
+        "role": "assistant",
+        "time": "2026-08-02T15:09:15.029454+00:00"
+      },
+      {
+        "text": "Hello. How may I help you today",
+        "role": "assistant",
+        "time": "2026-08-02T15:09:15.266448+00:00"
+      },
+      {
+        "text": "What is deep learning?",
+        "role": "user",
+        "time": "2026-08-02T15:09:15.347219+00:00"
+      },
+      {
+        "text": "Deep learning is",
+        "role": "assistant",
+        "time": "2026-08-02T15:09:15.433440+00:00"
+      },
+      {
+        "text": "Deep learning is a type of machine learning that uses multilayered neural network",
+        "role": "assistant",
+        "time": "2026-08-02T15:09:15.615612+00:00"
+      },
+      {
+        "text": "Deep learning is a type of machine learning that uses multilayered neural networks to recognize complex patterns in large amounts of",
+        "role": "assistant",
+        "time": "2026-08-02T15:09:15.742430+00:00"
+      },
+      {
+        "text": "Deep learning is a type of machine learning that uses multilayered neural networks to recognize complex patterns in large amounts of data. It powers to",
+        "role": "assistant",
+        "time": "2026-08-02T15:09:15.867002+00:00"
+      },
+      {
+        "text": "Deep learning is a type of machine learning that uses multilayered neural networks to recognize complex patterns in large amounts of data. It powers technologies such as",
+        "role": "assistant",
+        "time": "2026-08-02T15:09:15.973551+00:00"
+      },
+      {
+        "text": "Deep learning is a type of machine learning that uses multilayered neural networks to recognize complex pattern",
+        "role": "assistant",
+        "time": "2026-08-02T15:09:16.177877+00:00"
+      }
+    ],
+    "messages": [
+      {
+        "text": "Hello.",
+        "role": "assistant",
+        "time": "2026-08-02T15:09:15.029454+00:00"
+      },
+      {
+        "text": "Hello. How may I help you today",
+        "role": "assistant",
+        "time": "2026-08-02T15:09:15.266448+00:00"
+      },
+      {
+        "text": "What is deep learning?",
+        "role": "user",
+        "time": "2026-08-02T15:09:15.347219+00:00"
+      },
+      {
+        "text": "Deep learning is",
+        "role": "assistant",
+        "time": "2026-08-02T15:09:15.433440+00:00"
+      },
+      {
+        "text": "Deep learning is a type of machine learning that uses multilayered neural network",
+        "role": "assistant",
+        "time": "2026-08-02T15:09:15.615612+00:00"
+      },
+      {
+        "text": "Deep learning is a type of machine learning that uses multilayered neural networks to recognize complex patterns in large amounts of",
+        "role": "assistant",
+        "time": "2026-08-02T15:09:15.742430+00:00"
+      },
+      {
+        "text": "Deep learning is a type of machine learning that uses multilayered neural networks to recognize complex patterns in large amounts of data. It powers to",
+        "role": "assistant",
+        "time": "2026-08-02T15:09:15.867002+00:00"
+      },
+      {
+        "text": "Deep learning is a type of machine learning that uses multilayered neural networks to recognize complex patterns in large amounts of data. It powers technologies such as",
+        "role": "assistant",
+        "time": "2026-08-02T15:09:15.973551+00:00"
+      },
+      {
+        "text": "Deep learning is a type of machine learning that uses multilayered neural networks to recognize complex pattern",
+        "role": "assistant",
+        "time": "2026-08-02T15:09:16.177877+00:00"
+      }
+    ],
+    "n8n_events": [
+      {
+        "type": "transcript",
+        "data": {
+          "type": "transcript",
+          "transcript": "Hello.",
+          "role": "assistant",
+          "call_id": "930bae5f-f61d-4105-9597-df43d3e4ef98"
+        },
+        "response": {
+          "status": "error",
+          "message": "HTTPConnectionPool(host='localhost', port=5678): Max retries exceeded with url: /webhook/voice-agent (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=5678): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))"
+        },
+        "time": "2026-08-02T14:53:54.997556+00:00"
+      },
+      {
+        "type": "transcript",
+        "data": {
+          "type": "transcript",
+          "transcript": "Hello.",
+          "role": "assistant",
+          "call_id": "930bae5f-f61d-4105-9597-df43d3e4ef98"
+        },
+        "response": {
+          "status": "error",
+          "message": "HTTPConnectionPool(host='localhost', port=5678): Max retries exceeded with url: /webhook/voice-agent (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=5678): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))"
+        },
+        "time": "2026-08-02T14:54:11.444623+00:00"
+      },
+      {
+        "type": "transcript",
+        "data": {
+          "type": "transcript",
+          "transcript": "Hello. How may",
+          "role": "assistant",
+          "call_id": "930bae5f-f61d-4105-9597-df43d3e4ef98"
+        },
+        "response": {
+          "status": "error",
+          "message": "HTTPConnectionPool(host='localhost', port=5678): Max retries exceeded with url: /webhook/voice-agent (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=5678): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))"
+        },
+        "time": "2026-08-02T14:54:48.182142+00:00"
+      },
+      {
+        "type": "transcript",
+        "data": {
+          "type": "transcript",
+          "transcript": "Hello. How may",
+          "role": "assistant",
+          "call_id": "930bae5f-f61d-4105-9597-df43d3e4ef98"
+        },
+        "response": {
+          "status": "error",
+          "message": "HTTPConnectionPool(host='localhost', port=5678): Max retries exceeded with url: /webhook/voice-agent (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=5678): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))"
+        },
+        "time": "2026-08-02T14:54:52.368915+00:00"
+      },
+      {
+        "type": "transcript",
+        "data": {
+          "type": "transcript",
+          "transcript": "Hello. How may I help",
+          "role": "assistant",
+          "call_id": "930bae5f-f61d-4105-9597-df43d3e4ef98"
+        },
+        "response": {
+          "status": "error",
+          "message": "HTTPConnectionPool(host='localhost', port=5678): Max retries exceeded with url: /webhook/voice-agent (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=5678): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))"
+        },
+        "time": "2026-08-02T14:55:16.972387+00:00"
+      },
+      {
+        "type": "transcript",
+        "data": {
+          "type": "transcript",
+          "transcript": "Hello. How may I help",
+          "role": "assistant",
+          "call_id": "930bae5f-f61d-4105-9597-df43d3e4ef98"
+        },
+        "response": {
+          "status": "error",
+          "message": "HTTPConnectionPool(host='localhost', port=5678): Max retries exceeded with url: /webhook/voice-agent (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=5678): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))"
+        },
+        "time": "2026-08-02T14:55:33.489097+00:00"
+      },
+      {
+        "type": "transcript",
+        "data": {
+          "type": "transcript",
+          "transcript": "Hello. How may I help you today",
+          "role": "assistant",
+          "call_id": "930bae5f-f61d-4105-9597-df43d3e4ef98"
+        },
+        "response": {
+          "status": "error",
+          "message": "HTTPConnectionPool(host='localhost', port=5678): Max retries exceeded with url: /webhook/voice-agent (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=5678): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))"
+        },
+        "time": "2026-08-02T14:56:10.358374+00:00"
+      },
+      {
+        "type": "transcript",
+        "data": {
+          "type": "transcript",
+          "transcript": "Hello. How may I help you today",
+          "role": "assistant",
+          "call_id": "930bae5f-f61d-4105-9597-df43d3e4ef98"
+        },
+        "response": {
+          "status": "error",
+          "message": "HTTPConnectionPool(host='localhost', port=5678): Max retries exceeded with url: /webhook/voice-agent (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=5678): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))"
+        },
+        "time": "2026-08-02T14:56:14.533394+00:00"
+      },
+      {
+        "type": "transcript",
+        "data": {
+          "type": "transcript",
+          "transcript": "Hello. How may I help you today?",
+          "role": "assistant",
+          "call_id": "930bae5f-f61d-4105-9597-df43d3e4ef98"
+        },
+        "response": {
+          "status": "error",
+          "message": "HTTPConnectionPool(host='localhost', port=5678): Max retries exceeded with url: /webhook/voice-agent (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=5678): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))"
+        },
+        "time": "2026-08-02T14:56:47.370418+00:00"
+      },
+      {
+        "type": "transcript",
+        "data": {
+          "type": "transcript",
+          "transcript": "Hello. How may I help you today?",
+          "role": "assistant",
+          "call_id": "930bae5f-f61d-4105-9597-df43d3e4ef98"
+        },
+        "response": {
+          "status": "error",
+          "message": "HTTPConnectionPool(host='localhost', port=5678): Max retries exceeded with url: /webhook/voice-agent (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=5678): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))"
+        },
+        "time": "2026-08-02T14:57:08.054396+00:00"
+      },
+      {
+        "type": "transcript",
+        "data": {
+          "type": "transcript",
+          "transcript": "What is",
+          "role": "user",
+          "call_id": "930bae5f-f61d-4105-9597-df43d3e4ef98"
+        },
+        "response": {
+          "status": "error",
+          "message": "HTTPConnectionPool(host='localhost', port=5678): Max retries exceeded with url: /webhook/voice-agent (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=5678): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))"
+        },
+        "time": "2026-08-02T14:57:32.639871+00:00"
+      },
+      {
+        "type": "transcript",
+        "data": {
+          "type": "transcript",
+          "transcript": "What is",
+          "role": "user",
+          "call_id": "930bae5f-f61d-4105-9597-df43d3e4ef98"
+        },
+        "response": {
+          "status": "error",
+          "message": "HTTPConnectionPool(host='localhost', port=5678): Max retries exceeded with url: /webhook/voice-agent (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=5678): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))"
+        },
+        "time": "2026-08-02T14:57:40.837944+00:00"
+      },
+      {
+        "type": "transcript",
+        "data": {
+          "type": "transcript",
+          "transcript": "What is deep learning",
+          "role": "user",
+          "call_id": "930bae5f-f61d-4105-9597-df43d3e4ef98"
+        },
+        "response": {
+          "status": "error",
+          "message": "HTTPConnectionPool(host='localhost', port=5678): Max retries exceeded with url: /webhook/voice-agent (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=5678): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))"
+        },
+        "time": "2026-08-02T14:58:09.517467+00:00"
+      },
+      {
+        "type": "transcript",
+        "data": {
+          "type": "transcript",
+          "transcript": "What is deep learning",
+          "role": "user",
+          "call_id": "930bae5f-f61d-4105-9597-df43d3e4ef98"
+        },
+        "response": {
+          "status": "error",
+          "message": "HTTPConnectionPool(host='localhost', port=5678): Max retries exceeded with url: /webhook/voice-agent (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=5678): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))"
+        },
+        "time": "2026-08-02T14:58:17.758767+00:00"
+      },
+      {
+        "type": "transcript",
+        "data": {
+          "type": "transcript",
+          "transcript": "What is deep learning?",
+          "role": "user",
+          "call_id": "930bae5f-f61d-4105-9597-df43d3e4ef98"
+        },
+        "response": {
+          "status": "error",
+          "message": "HTTPConnectionPool(host='localhost', port=5678): Max retries exceeded with url: /webhook/voice-agent (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=5678): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))"
+        },
+        "time": "2026-08-02T14:58:54.740298+00:00"
+      },
+      {
+        "type": "transcript",
+        "data": {
+          "type": "transcript",
+          "transcript": "What is deep learning?",
+          "role": "user",
+          "call_id": "930bae5f-f61d-4105-9597-df43d3e4ef98"
+        },
+        "response": {
+          "status": "error",
+          "message": "HTTPConnectionPool(host='localhost', port=5678): Max retries exceeded with url: /webhook/voice-agent (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=5678): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))"
+        },
+        "time": "2026-08-02T14:59:03.175273+00:00"
+      },
+      {
+        "type": "transcript",
+        "data": {
+          "type": "transcript",
+          "transcript": "Deep",
+          "role": "assistant",
+          "call_id": "930bae5f-f61d-4105-9597-df43d3e4ef98"
+        },
+        "response": {
+          "status": "error",
+          "message": "HTTPConnectionPool(host='localhost', port=5678): Max retries exceeded with url: /webhook/voice-agent (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=5678): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))"
+        },
+        "time": "2026-08-02T14:59:36.029193+00:00"
+      },
+      {
+        "type": "transcript",
+        "data": {
+          "type": "transcript",
+          "transcript": "Deep",
+          "role": "assistant",
+          "call_id": "930bae5f-f61d-4105-9597-df43d3e4ef98"
+        },
+        "response": {
+          "status": "error",
+          "message": "HTTPConnectionPool(host='localhost', port=5678): Max retries exceeded with url: /webhook/voice-agent (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=5678): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))"
+        },
+        "time": "2026-08-02T14:59:48.388694+00:00"
+      },
+      {
+        "type": "transcript",
+        "data": {
+          "type": "transcript",
+          "transcript": "Deep learning is",
+          "role": "assistant",
+          "call_id": "930bae5f-f61d-4105-9597-df43d3e4ef98"
+        },
+        "response": {
+          "status": "error",
+          "message": "HTTPConnectionPool(host='localhost', port=5678): Max retries exceeded with url: /webhook/voice-agent (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=5678): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))"
+        },
+        "time": "2026-08-02T15:00:17.228151+00:00"
+      },
+      {
+        "type": "transcript",
+        "data": {
+          "type": "transcript",
+          "transcript": "Deep learning is",
+          "role": "assistant",
+          "call_id": "930bae5f-f61d-4105-9597-df43d3e4ef98"
+        },
+        "response": {
+          "status": "error",
+          "message": "HTTPConnectionPool(host='localhost', port=5678): Max retries exceeded with url: /webhook/voice-agent (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=5678): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))"
+        },
+        "time": "2026-08-02T15:00:21.361046+00:00"
+      },
+      {
+        "type": "transcript",
+        "data": {
+          "type": "transcript",
+          "transcript": "Deep learning is a type",
+          "role": "assistant",
+          "call_id": "930bae5f-f61d-4105-9597-df43d3e4ef98"
+        },
+        "response": {
+          "status": "error",
+          "message": "HTTPConnectionPool(host='localhost', port=5678): Max retries exceeded with url: /webhook/voice-agent (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=5678): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))"
+        },
+        "time": "2026-08-02T15:00:54.226645+00:00"
+      },
+      {
+        "type": "transcript",
+        "data": {
+          "type": "transcript",
+          "transcript": "Deep learning is a type",
+          "role": "assistant",
+          "call_id": "930bae5f-f61d-4105-9597-df43d3e4ef98"
+        },
+        "response": {
+          "status": "error",
+          "message": "HTTPConnectionPool(host='localhost', port=5678): Max retries exceeded with url: /webhook/voice-agent (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=5678): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))"
+        },
+        "time": "2026-08-02T15:01:02.533753+00:00"
+      },
+      {
+        "type": "transcript",
+        "data": {
+          "type": "transcript",
+          "transcript": "Deep learning is a type of machine",
+          "role": "assistant",
+          "call_id": "930bae5f-f61d-4105-9597-df43d3e4ef98"
+        },
+        "response": {
+          "status": "error",
+          "message": "HTTPConnectionPool(host='localhost', port=5678): Max retries exceeded with url: /webhook/voice-agent (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=5678): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))"
+        },
+        "time": "2026-08-02T15:01:39.468294+00:00"
+      },
+      {
+        "type": "transcript",
+        "data": {
+          "type": "transcript",
+          "transcript": "Deep learning is a type of machine",
+          "role": "assistant",
+          "call_id": "930bae5f-f61d-4105-9597-df43d3e4ef98"
+        },
+        "response": {
+          "status": "error",
+          "message": "HTTPConnectionPool(host='localhost', port=5678): Max retries exceeded with url: /webhook/voice-agent (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=5678): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))"
+        },
+        "time": "2026-08-02T15:01:56.020321+00:00"
+      },
+      {
+        "type": "transcript",
+        "data": {
+          "type": "transcript",
+          "transcript": "Deep learning is a type of machine learning that",
+          "role": "assistant",
+          "call_id": "930bae5f-f61d-4105-9597-df43d3e4ef98"
+        },
+        "response": {
+          "status": "error",
+          "message": "HTTPConnectionPool(host='localhost', port=5678): Max retries exceeded with url: /webhook/voice-agent (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=5678): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))"
+        },
+        "time": "2026-08-02T15:02:20.585842+00:00"
+      },
+      {
+        "type": "transcript",
+        "data": {
+          "type": "transcript",
+          "transcript": "Deep learning is a type of machine learning that",
+          "role": "assistant",
+          "call_id": "930bae5f-f61d-4105-9597-df43d3e4ef98"
+        },
+        "response": {
+          "status": "error",
+          "message": "HTTPConnectionPool(host='localhost', port=5678): Max retries exceeded with url: /webhook/voice-agent (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=5678): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))"
+        },
+        "time": "2026-08-02T15:02:28.877671+00:00"
+      },
+      {
+        "type": "transcript",
+        "data": {
+          "type": "transcript",
+          "transcript": "Deep learning is a type of machine learning that uses most",
+          "role": "assistant",
+          "call_id": "930bae5f-f61d-4105-9597-df43d3e4ef98"
+        },
+        "response": {
+          "status": "error",
+          "message": "HTTPConnectionPool(host='localhost', port=5678): Max retries exceeded with url: /webhook/voice-agent (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=5678): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))"
+        },
+        "time": "2026-08-02T15:03:01.812576+00:00"
+      },
+      {
+        "type": "transcript",
+        "data": {
+          "type": "transcript",
+          "transcript": "Deep learning is a type of machine learning that uses most",
+          "role": "assistant",
+          "call_id": "930bae5f-f61d-4105-9597-df43d3e4ef98"
+        },
+        "response": {
+          "status": "error",
+          "message": "HTTPConnectionPool(host='localhost', port=5678): Max retries exceeded with url: /webhook/voice-agent (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=5678): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))"
+        },
+        "time": "2026-08-02T15:03:10.090180+00:00"
+      },
+      {
+        "type": "transcript",
+        "data": {
+          "type": "transcript",
+          "transcript": "Deep learning is a type of machine learning that uses multilayered neural network",
+          "role": "assistant",
+          "call_id": "930bae5f-f61d-4105-9597-df43d3e4ef98"
+        },
+        "response": {
+          "status": "error",
+          "message": "HTTPConnectionPool(host='localhost', port=5678): Max retries exceeded with url: /webhook/voice-agent (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=5678): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))"
+        },
+        "time": "2026-08-02T15:03:42.936334+00:00"
+      },
+      {
+        "type": "transcript",
+        "data": {
+          "type": "transcript",
+          "transcript": "Deep learning is a type of machine learning that uses multilayered neural network",
+          "role": "assistant",
+          "call_id": "930bae5f-f61d-4105-9597-df43d3e4ef98"
+        },
+        "response": {
+          "status": "error",
+          "message": "HTTPConnectionPool(host='localhost', port=5678): Max retries exceeded with url: /webhook/voice-agent (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=5678): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))"
+        },
+        "time": "2026-08-02T15:03:51.208216+00:00"
+      },
+      {
+        "type": "transcript",
+        "data": {
+          "type": "transcript",
+          "transcript": "Deep learning is a type of machine learning that uses multilayered neural networks to record",
+          "role": "assistant",
+          "call_id": "930bae5f-f61d-4105-9597-df43d3e4ef98"
+        },
+        "response": {
+          "status": "error",
+          "message": "HTTPConnectionPool(host='localhost', port=5678): Max retries exceeded with url: /webhook/voice-agent (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=5678): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))"
+        },
+        "time": "2026-08-02T15:04:24.092057+00:00"
+      },
+      {
+        "type": "transcript",
+        "data": {
+          "type": "transcript",
+          "transcript": "Deep learning is a type of machine learning that uses multilayered neural networks to record",
+          "role": "assistant",
+          "call_id": "930bae5f-f61d-4105-9597-df43d3e4ef98"
+        },
+        "response": {
+          "status": "error",
+          "message": "HTTPConnectionPool(host='localhost', port=5678): Max retries exceeded with url: /webhook/voice-agent (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=5678): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))"
+        },
+        "time": "2026-08-02T15:04:32.359709+00:00"
+      },
+      {
+        "type": "transcript",
+        "data": {
+          "type": "transcript",
+          "transcript": "Deep learning is a type of machine learning that uses multilayered neural networks to recognize complex pattern",
+          "role": "assistant",
+          "call_id": "930bae5f-f61d-4105-9597-df43d3e4ef98"
+        },
+        "response": {
+          "status": "error",
+          "message": "HTTPConnectionPool(host='localhost', port=5678): Max retries exceeded with url: /webhook/voice-agent (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=5678): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))"
+        },
+        "time": "2026-08-02T15:05:05.211106+00:00"
+      },
+      {
+        "type": "transcript",
+        "data": {
+          "type": "transcript",
+          "transcript": "Deep learning is a type of machine learning that uses multilayered neural networks to recognize complex pattern",
+          "role": "assistant",
+          "call_id": "930bae5f-f61d-4105-9597-df43d3e4ef98"
+        },
+        "response": {
+          "status": "error",
+          "message": "HTTPConnectionPool(host='localhost', port=5678): Max retries exceeded with url: /webhook/voice-agent (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=5678): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))"
+        },
+        "time": "2026-08-02T15:05:13.466002+00:00"
+      },
+      {
+        "type": "transcript",
+        "data": {
+          "type": "transcript",
+          "transcript": "Deep learning is a type of machine learning that uses multilayered neural networks to recognize complex patterns in large",
+          "role": "assistant",
+          "call_id": "930bae5f-f61d-4105-9597-df43d3e4ef98"
+        },
+        "response": {
+          "status": "error",
+          "message": "HTTPConnectionPool(host='localhost', port=5678): Max retries exceeded with url: /webhook/voice-agent (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=5678): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))"
+        },
+        "time": "2026-08-02T15:05:46.321608+00:00"
+      },
+      {
+        "type": "transcript",
+        "data": {
+          "type": "transcript",
+          "transcript": "Deep learning is a type of machine learning that uses multilayered neural networks to recognize complex patterns in large",
+          "role": "assistant",
+          "call_id": "930bae5f-f61d-4105-9597-df43d3e4ef98"
+        },
+        "response": {
+          "status": "error",
+          "message": "HTTPConnectionPool(host='localhost', port=5678): Max retries exceeded with url: /webhook/voice-agent (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=5678): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))"
+        },
+        "time": "2026-08-02T15:05:54.579051+00:00"
+      },
+      {
+        "type": "transcript",
+        "data": {
+          "type": "transcript",
+          "transcript": "Deep learning is a type of machine learning that uses multilayered neural networks to recognize complex patterns in large amounts of",
+          "role": "assistant",
+          "call_id": "930bae5f-f61d-4105-9597-df43d3e4ef98"
+        },
+        "response": {
+          "status": "error",
+          "message": "HTTPConnectionPool(host='localhost', port=5678): Max retries exceeded with url: /webhook/voice-agent (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=5678): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))"
+        },
+        "time": "2026-08-02T15:06:27.402056+00:00"
+      },
+      {
+        "type": "transcript",
+        "data": {
+          "type": "transcript",
+          "transcript": "Deep learning is a type of machine learning that uses multilayered neural networks to recognize complex patterns in large amounts of",
+          "role": "assistant",
+          "call_id": "930bae5f-f61d-4105-9597-df43d3e4ef98"
+        },
+        "response": {
+          "status": "error",
+          "message": "HTTPConnectionPool(host='localhost', port=5678): Max retries exceeded with url: /webhook/voice-agent (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=5678): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))"
+        },
+        "time": "2026-08-02T15:06:35.627450+00:00"
+      },
+      {
+        "type": "transcript",
+        "data": {
+          "type": "transcript",
+          "transcript": "Deep learning is a type of machine learning that uses multilayered neural networks to recognize complex patterns in large amounts of data. It",
+          "role": "assistant",
+          "call_id": "930bae5f-f61d-4105-9597-df43d3e4ef98"
+        },
+        "response": {
+          "status": "error",
+          "message": "HTTPConnectionPool(host='localhost', port=5678): Max retries exceeded with url: /webhook/voice-agent (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=5678): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))"
+        },
+        "time": "2026-08-02T15:07:08.280903+00:00"
+      },
+      {
+        "type": "transcript",
+        "data": {
+          "type": "transcript",
+          "transcript": "Deep learning is a type of machine learning that uses multilayered neural networks to recognize complex patterns in large amounts of data. It",
+          "role": "assistant",
+          "call_id": "930bae5f-f61d-4105-9597-df43d3e4ef98"
+        },
+        "response": {
+          "status": "error",
+          "message": "HTTPConnectionPool(host='localhost', port=5678): Max retries exceeded with url: /webhook/voice-agent (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=5678): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))"
+        },
+        "time": "2026-08-02T15:07:16.473071+00:00"
+      },
+      {
+        "type": "transcript",
+        "data": {
+          "type": "transcript",
+          "transcript": "Deep learning is a type of machine learning that uses multilayered neural networks to recognize complex patterns in large amounts of data. It powers to",
+          "role": "assistant",
+          "call_id": "930bae5f-f61d-4105-9597-df43d3e4ef98"
+        },
+        "response": {
+          "status": "error",
+          "message": "HTTPConnectionPool(host='localhost', port=5678): Max retries exceeded with url: /webhook/voice-agent (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=5678): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))"
+        },
+        "time": "2026-08-02T15:07:48.990265+00:00"
+      },
+      {
+        "type": "transcript",
+        "data": {
+          "type": "transcript",
+          "transcript": "Deep learning is a type of machine learning that uses multilayered neural networks to recognize complex patterns in large amounts of data. It powers to",
+          "role": "assistant",
+          "call_id": "930bae5f-f61d-4105-9597-df43d3e4ef98"
+        },
+        "response": {
+          "status": "error",
+          "message": "HTTPConnectionPool(host='localhost', port=5678): Max retries exceeded with url: /webhook/voice-agent (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=5678): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))"
+        },
+        "time": "2026-08-02T15:07:57.130989+00:00"
+      },
+      {
+        "type": "transcript",
+        "data": {
+          "type": "transcript",
+          "transcript": "Deep learning is a type of machine learning that uses multilayered neural networks to recognize complex patterns in large amounts of data. It powers technologies such as",
+          "role": "assistant",
+          "call_id": "930bae5f-f61d-4105-9597-df43d3e4ef98"
+        },
+        "response": {
+          "status": "error",
+          "message": "HTTPConnectionPool(host='localhost', port=5678): Max retries exceeded with url: /webhook/voice-agent (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=5678): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))"
+        },
+        "time": "2026-08-02T15:08:29.886224+00:00"
+      },
+      {
+        "type": "transcript",
+        "data": {
+          "type": "transcript",
+          "transcript": "Deep learning is a type of machine learning that uses multilayered neural networks to recognize complex patterns in large amounts of data. It powers technologies such as",
+          "role": "assistant",
+          "call_id": "930bae5f-f61d-4105-9597-df43d3e4ef98"
+        },
+        "response": {
+          "status": "error",
+          "message": "HTTPConnectionPool(host='localhost', port=5678): Max retries exceeded with url: /webhook/voice-agent (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=5678): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))"
+        },
+        "time": "2026-08-02T15:08:38.121854+00:00"
+      },
+      {
+        "type": "transcript",
+        "data": {
+          "type": "transcript",
+          "transcript": "Deep learning is a type of machine learning that uses multilayered neural networks to recognize complex patterns in large amounts of data. It powers technologies such as image recognition",
+          "role": "assistant",
+          "call_id": "930bae5f-f61d-4105-9597-df43d3e4ef98"
+        },
+        "response": {
+          "status": "error",
+          "message": "HTTPConnectionPool(host='localhost', port=5678): Max retries exceeded with url: /webhook/voice-agent (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=5678): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))"
+        },
+        "time": "2026-08-02T15:09:10.821517+00:00"
+      },
+      {
+        "type": "transcript",
+        "data": {
+          "type": "transcript",
+          "transcript": "Deep learning is a type of machine learning that uses multilayered neural networks to recognize complex patterns in large amounts of data. It powers technologies such as image recognition",
+          "role": "assistant",
+          "call_id": "930bae5f-f61d-4105-9597-df43d3e4ef98"
+        },
+        "response": {
+          "status": "error",
+          "message": "HTTPConnectionPool(host='localhost', port=5678): Max retries exceeded with url: /webhook/voice-agent (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=5678): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))"
+        },
+        "time": "2026-08-02T15:09:14.949369+00:00"
+      }
+    ]
+  },
+  {
+    "id": "5d4f69bd-4eb6-4ec5-af12-7c7c458a4f89",
+    "title": "Voice Agent Call",
+    "status": "active",
+    "started_at": "2026-08-02T15:09:15.945726+00:00",
+    "ended_at": null,
+    "duration_seconds": 0,
+    "transcripts": [
+      {
+        "text": "Hello. How may",
+        "role": "assistant",
+        "time": "2026-08-02T15:12:45.623510+00:00"
+      },
+      {
+        "text": "Hello. How may I help you",
+        "role": "assistant",
+        "time": "2026-08-02T15:12:45.713436+00:00"
+      },
+      {
+        "text": "Hello. How may I help you today?",
+        "role": "assistant",
+        "time": "2026-08-02T15:12:45.811283+00:00"
+      }
+    ],
+    "messages": [
+      {
+        "text": "Hello. How may",
+        "role": "assistant",
+        "time": "2026-08-02T15:12:45.623510+00:00"
+      },
+      {
+        "text": "Hello. How may I help you",
+        "role": "assistant",
+        "time": "2026-08-02T15:12:45.713436+00:00"
+      },
+      {
+        "text": "Hello. How may I help you today?",
+        "role": "assistant",
+        "time": "2026-08-02T15:12:45.811283+00:00"
+      }
+    ],
+    "n8n_events": [
+      {
+        "type": "transcript",
+        "data": {
+          "type": "transcript",
+          "transcript": "Hello.",
+          "role": "assistant",
+          "call_id": "5d4f69bd-4eb6-4ec5-af12-7c7c458a4f89"
+        },
+        "response": {
+          "status": "error",
+          "message": "HTTPConnectionPool(host='localhost', port=5678): Max retries exceeded with url: /webhook/voice-agent (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=5678): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))"
+        },
+        "time": "2026-08-02T15:10:10.680298+00:00"
+      },
+      {
+        "type": "transcript",
+        "data": {
+          "type": "transcript",
+          "transcript": "Hello.",
+          "role": "assistant",
+          "call_id": "5d4f69bd-4eb6-4ec5-af12-7c7c458a4f89"
+        },
+        "response": {
+          "status": "error",
+          "message": "HTTPConnectionPool(host='localhost', port=5678): Max retries exceeded with url: /webhook/voice-agent (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=5678): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))"
+        },
+        "time": "2026-08-02T15:10:18.870149+00:00"
+      },
+      {
+        "type": "transcript",
+        "data": {
+          "type": "transcript",
+          "transcript": "Hello. How may",
+          "role": "assistant",
+          "call_id": "5d4f69bd-4eb6-4ec5-af12-7c7c458a4f89"
+        },
+        "response": {
+          "status": "error",
+          "message": "HTTPConnectionPool(host='localhost', port=5678): Max retries exceeded with url: /webhook/voice-agent (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=5678): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))"
+        },
+        "time": "2026-08-02T15:11:03.655475+00:00"
+      },
+      {
+        "type": "transcript",
+        "data": {
+          "type": "transcript",
+          "transcript": "Hello. How may",
+          "role": "assistant",
+          "call_id": "5d4f69bd-4eb6-4ec5-af12-7c7c458a4f89"
+        },
+        "response": {
+          "status": "error",
+          "message": "HTTPConnectionPool(host='localhost', port=5678): Max retries exceeded with url: /webhook/voice-agent (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=5678): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))"
+        },
+        "time": "2026-08-02T15:11:07.778734+00:00"
+      },
+      {
+        "type": "transcript",
+        "data": {
+          "type": "transcript",
+          "transcript": "Hello. How may I help you",
+          "role": "assistant",
+          "call_id": "5d4f69bd-4eb6-4ec5-af12-7c7c458a4f89"
+        },
+        "response": {
+          "status": "error",
+          "message": "HTTPConnectionPool(host='localhost', port=5678): Max retries exceeded with url: /webhook/voice-agent (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=5678): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))"
+        },
+        "time": "2026-08-02T15:11:48.469478+00:00"
+      },
+      {
+        "type": "transcript",
+        "data": {
+          "type": "transcript",
+          "transcript": "Hello. How may I help you",
+          "role": "assistant",
+          "call_id": "5d4f69bd-4eb6-4ec5-af12-7c7c458a4f89"
+        },
+        "response": {
+          "status": "error",
+          "message": "HTTPConnectionPool(host='localhost', port=5678): Max retries exceeded with url: /webhook/voice-agent (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=5678): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))"
+        },
+        "time": "2026-08-02T15:11:56.668551+00:00"
+      },
+      {
+        "type": "transcript",
+        "data": {
+          "type": "transcript",
+          "transcript": "Hello. How may I help you today?",
+          "role": "assistant",
+          "call_id": "5d4f69bd-4eb6-4ec5-af12-7c7c458a4f89"
+        },
+        "response": {
+          "status": "error",
+          "message": "HTTPConnectionPool(host='localhost', port=5678): Max retries exceeded with url: /webhook/voice-agent (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=5678): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))"
+        },
+        "time": "2026-08-02T15:12:41.404907+00:00"
+      },
+      {
+        "type": "transcript",
+        "data": {
+          "type": "transcript",
+          "transcript": "Hello. How may I help you today?",
+          "role": "assistant",
+          "call_id": "5d4f69bd-4eb6-4ec5-af12-7c7c458a4f89"
+        },
+        "response": {
+          "status": "error",
+          "message": "HTTPConnectionPool(host='localhost', port=5678): Max retries exceeded with url: /webhook/voice-agent (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=5678): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))"
+        },
+        "time": "2026-08-02T15:12:45.528412+00:00"
+      }
+    ]
+  }
+]
