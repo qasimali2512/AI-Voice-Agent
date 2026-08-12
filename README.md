@@ -99,7 +99,7 @@ AI-Voice-Agent/
 ## Clone Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/AI-Voice-Agent.git
+git clone https://github.com/qasimali2512/AI-Voice-Agent.git
 ```
 
 ---
