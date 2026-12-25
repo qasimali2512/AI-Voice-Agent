@@ -18,3 +18,11 @@ def status():
         "vapi": "configured",
         "n8n": "configured",
     }
+
+
+@router.api_route("/health", methods=["GET", "HEAD"])
+def health():
+    return {
+        "status": "healthy",
+        "service": "AI Voice Agent",
+    }
